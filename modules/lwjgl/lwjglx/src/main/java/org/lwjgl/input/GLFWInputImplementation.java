@@ -15,7 +15,7 @@ public class GLFWInputImplementation implements InputImplementation {
     private final EventQueue keyboardEventQueue = new EventQueue(Keyboard.EVENT_SIZE);
     private final ByteBuffer keyboardEvent = ByteBuffer.allocate(Keyboard.EVENT_SIZE);
     public final byte[] key_down_buffer = new byte[Keyboard.KEYBOARD_SIZE];
-    public final byte[] mouse_buffer = new byte[3];
+    public final byte[] mouse_buffer = new byte[GLFW.GLFW_MOUSE_BUTTON_LAST + 1];
     public int mouseX = 0, lastPhysicalX = 0;
     public int mouseY = 0, lastPhysicalY = 0;
     public int mouseZ = 0;
